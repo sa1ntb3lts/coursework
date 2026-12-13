@@ -19,3 +19,6 @@
 [submodule "3rd-semester/systems-development-3/arraylist-vs-linkedlist"]
 	path = 3rd-semester/systems-development-3/arraylist-vs-linkedlist
 	url = https://github.com/sa1ntb3lts/arraylist-vs-linkedlist.git
+[submodule "3rd-semester/systems-development-3/Analizador-CSV"]
+	path = 3rd-semester/systems-development-3/Analizador-CSV
+	url = https://github.com/sa1ntb3lts/Analizador-CSV.git
