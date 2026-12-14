@@ -25,3 +25,6 @@
 [submodule "3rd-semester/systems-development-3/Practica-Estandares-Java"]
 	path = 3rd-semester/systems-development-3/Practica-Estandares-Java
 	url = https://github.com/sa1ntb3lts/Practica-Estandares-Java.git
+[submodule "3rd-semester/systems-development-3/calculadora-estadistica"]
+	path = 3rd-semester/systems-development-3/calculadora-estadistica
+	url = https://github.com/sa1ntb3lts/calculadora-estadistica.git
