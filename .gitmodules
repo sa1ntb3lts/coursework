@@ -28,3 +28,6 @@
 [submodule "3rd-semester/systems-development-3/calculadora-estadistica"]
 	path = 3rd-semester/systems-development-3/calculadora-estadistica
 	url = https://github.com/sa1ntb3lts/calculadora-estadistica.git
+[submodule "3rd-semester/systems-development-3/liga-xsd-xml"]
+	path = 3rd-semester/systems-development-3/liga-xsd-xml
+	url = https://github.com/sa1ntb3lts/liga-xsd-xml.git
