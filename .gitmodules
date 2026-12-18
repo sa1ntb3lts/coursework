@@ -37,3 +37,6 @@
 [submodule "3rd-semester/systems-development-3/gestor-tareas"]
 	path = 3rd-semester/systems-development-3/gestor-tareas
 	url = https://github.com/sa1ntb3lts/gestor-tareas.git
+[submodule "3rd-semester/systems-development-3/svg-graphics"]
+	path = 3rd-semester/systems-development-3/svg-graphics
+	url = https://github.com/sa1ntb3lts/svg-graphics.git
